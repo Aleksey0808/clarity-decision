@@ -1,0 +1,29 @@
+{
+	"project_info": {
+		"project_number": "489762477875",
+		"project_id": "qvatum-ai",
+		"storage_bucket": "qvatum-ai.firebasestorage.app"
+	},
+	"client": [
+		{
+			"client_info": {
+				"mobilesdk_app_id": "1:489762477875:android:5055c8ee7ff2da640cd046",
+				"android_client_info": {
+					"package_name": "com.claritcsdydecisionnn"
+				}
+			},
+			"oauth_client": [],
+			"api_key": [
+				{
+					"current_key": "AIzaSyC6PcWf2hxvTsHfA10u72D61abf3lGHfAA"
+				}
+			],
+			"services": {
+				"appinvite_service": {
+					"other_platform_oauth_client": []
+				}
+			}
+		}
+	],
+	"configuration_version": "1"
+}

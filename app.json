@@ -1,0 +1,108 @@
+{
+	"expo": {
+		"name": "Clarity Decision",
+		"slug": "claritydecision",
+		"scheme": "claritydecision",
+		"version": "1.0.0",
+		"orientation": "default",
+		"icon": "./assets/logoWhite.png",
+		"userInterfaceStyle": "light",
+		"newArchEnabled": true,
+		"splash": {
+			"image": "./assets/logoWhite.png",
+			"resizeMode": "contain",
+			"backgroundColor": "#ffffff"
+		},
+		"ios": {
+			"supportsTablet": false,
+			"infoPlist": {
+				"UIBackgroundModes": ["remote-notification"],
+				"NSUserNotificationsUsageDescription": "We'll send you a daily reminder to do a good deed. Enable notifications so you don't miss it ✨",
+				"SKAdNetworkItems": [
+					{
+						"SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+					}
+				]
+			},
+			"bundleIdentifier": "com.claritcsdydecisionnn",
+			"associatedDomains": ["claritydecision.onelink.me"]
+		},
+		"android": {
+			"workflow": "managed",
+			"adaptiveIcon": {
+				"foregroundImage": "./assets/logoWhite.png",
+				"backgroundColor": "#ffffff"
+			},
+			"package": "com.claritcsdydecisionnn",
+			"permissions": [
+				"android.permission.POST_NOTIFICATIONS",
+				"com.google.android.gms.permission.AD_ID",
+				"android.permission.CAMERA",
+				"android.permission.INTERNET",
+				"android.permission.RECORD_AUDIO",
+				"ACCESS_FINE_LOCATION",
+				"android.permission.ACCESS_COARSE_LOCATION",
+				"android.permission.ACCESS_FINE_LOCATION"
+			]
+		},
+		"web": {
+			"favicon": "./assets/logoWhite.png"
+		},
+		"plugins": [
+			[
+				"expo-build-properties",
+				{
+					"ios": {
+						"useFrameworks": "static",
+						"forceStaticLinking": ["RNFBApp"],
+						"deploymentTarget": "15.1",
+						"stripDebugSymbols": true,
+						"enableBitcode": false
+					},
+					"android": {
+						"enableProguardInReleaseBuilds": true,
+						"enableMinifyInReleaseBuilds": true
+					}
+				}
+			]
+		],
+		"extra": {
+			"eas": {
+				"projectId": "",
+				"build": {
+					"experimental": {
+						"ios": {
+							"appExtensions": [
+								{
+									"targetName": "OneSignalNotificationServiceExtension",
+									"bundleIdentifier": "com.claritcsdydecisionnn.OneSignalNotificationServiceExtension",
+									"entitlements": {
+										"com.apple.security.application-groups": [
+											"group.com.claritcsdydecisionnn.onesignal"
+										]
+									}
+								}
+							]
+						}
+					}
+				}
+			}
+		},
+		"runtimeVersion": "1.0.0",
+		"updates": {
+			"requestHeaders": {
+				"expo-channel-name": "claritydecision"
+			},
+			"url": ""
+		}
+	}
+}
